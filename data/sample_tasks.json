@@ -1,0 +1,64 @@
+[
+  {
+    "task_id": "demo-001",
+    "query": "official government guidance for renewing an Indian passport",
+    "results": [
+      {
+        "title": "Passport Seva - Official Portal",
+        "url": "https://www.passportindia.gov.in/",
+        "relevance": 5,
+        "credibility": 5,
+        "freshness": 5,
+        "locale_fit": 5,
+        "rationale": "The official government portal directly supports the passport renewal task.",
+        "evidence": "Government-operated Passport Seva portal."
+      },
+      {
+        "title": "Travel blog: documents needed for passports",
+        "url": "https://example.com/travel-blog",
+        "relevance": 3,
+        "credibility": 2,
+        "freshness": 2,
+        "locale_fit": 4,
+        "rationale": "May provide general context, but is not the primary authority and may be outdated.",
+        "evidence": "Third-party blog; publication date should be checked."
+      },
+      {
+        "title": "Passport renewal guide for US citizens",
+        "url": "https://example.org/us-passport",
+        "relevance": 1,
+        "credibility": 3,
+        "freshness": 3,
+        "locale_fit": 0,
+        "rationale": "The topic overlaps, but the jurisdiction does not match the Indian query.",
+        "evidence": "Content explicitly concerns US passports."
+      }
+    ]
+  },
+  {
+    "task_id": "demo-002",
+    "query": "current weather in Pune today",
+    "results": [
+      {
+        "title": "Live Pune weather forecast",
+        "url": "https://weather.example.test/pune",
+        "relevance": 5,
+        "credibility": 3,
+        "freshness": 5,
+        "locale_fit": 5,
+        "rationale": "A live local forecast matches the time-sensitive query; publisher credibility should be independently checked.",
+        "evidence": "Page indicates a current update and Pune location."
+      },
+      {
+        "title": "Climate averages in Maharashtra",
+        "url": "https://climate.example.test/maharashtra",
+        "relevance": 2,
+        "credibility": 4,
+        "freshness": 3,
+        "locale_fit": 5,
+        "rationale": "Useful background, but climate averages do not answer today's weather.",
+        "evidence": "Long-term averages rather than a daily forecast."
+      }
+    ]
+  }
+]
